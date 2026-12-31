@@ -239,3 +239,9 @@ flake8 django_permanent
 coverage run runtests.py
 coverage report
 ```
+
+## Apps using django-permanent / extensions
+
+- [django-permanent-helpers](https://github.com/bashu/django-permanent-helpers) - admin helpers for listing, filtering and restoring deleted objects
+
+Open a pull request to add yours here.
